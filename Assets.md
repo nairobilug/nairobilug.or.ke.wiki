@@ -6,6 +6,7 @@ Service 🔧 | Control :godmode:
 [Google+](https://plus.google.com/u/0/communities/107260210367217532462) | highPriestLOL
 [Twitter](https://twitter.com/nairobilug) | stickyboy, raywan
 IRC - #nairobilug | stickyboy, raywan, eebrah
+Gmail - nairobilug [@] gmail | stickyboy, raywan
 [Gitter](https://gitter.im/nairobilug) | Unknown 🔥
 [Reddit](https://www.reddit.com/r/nairobilug) | Unknown 🔥
 [Slack](https://nairobilug.slack.com/) | (╯°□°)╯︵ ┻━┻
