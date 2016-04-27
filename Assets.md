@@ -8,6 +8,7 @@ Service 🔧 | Control :godmode:
 IRC - #nairobilug | Unknown 🔥
 [Gitter](https://gitter.im/nairobilug) | Unknown 🔥
 [Reddit](https://www.reddit.com/r/nairobilug) | Unknown 🔥
+[Slack](https://nairobilug.slack.com/) | WTF 🔥
 
 ![](http://gifs.joelglovier.com/contempt/Dwight-Schrute-look-of-disapproval.gif)
 
