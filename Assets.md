@@ -1,4 +1,4 @@
-Service 🔧 | Link
+Service 🔧 | Control :godmode:
 --- | ---
 [Website](https://nairobilug.or.ke/) | Unknown 🔥
 [Github](https://github.com/nairobilug) | stickyboy, raywan
