@@ -2,7 +2,7 @@ Service 🔧 | Control :godmode:
 --- | ---
 [Website](https://nairobilug.or.ke/) | Unknown 🔥
 [Github](https://github.com/nairobilug) | stickyboy, raywan
-[Google Groups](https://groups.google.com/group/nairobi-gnu) | stickyboy, nj3ma, raywan
+[Google Groups](https://groups.google.com/group/nairobi-gnu) | stickyboy, raywan
 [Google+](https://plus.google.com/u/0/communities/107260210367217532462) | highPriestLOL
 [Twitter](https://twitter.com/nairobilug) | stickyboy, raywan
 IRC - #nairobilug | stickyboy, raywan, eebrah
