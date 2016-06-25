@@ -1,7 +1,8 @@
-A table of **known** @nairobilug moderators by service. If you'd like to be a moderator, please open an [issue](https://github.com/nairobilug/nairobilug.or.ke/issues) on the @nairobilug repo. 
-Please refrain from creating new communities without a discussion! 
+A table of **known** @nairobilug moderators by service. If you'd like to be a moderator, please open an [issue](https://github.com/nairobilug/nairobilug.or.ke/issues) on the @nairobilug repo.
 
-Service | Moderator
+Please refrain from creating new communities without a discussion! In the long term, we should devise a system to ensure an routine (democratic) selection of moderators.
+
+Service | Moderator (IRC)
 --- | ---
 [Website](https://nairobilug.or.ke/) | Unknown 🔥
 [Github](https://github.com/nairobilug) | stickyboy, rwanyoike
@@ -13,5 +14,4 @@ Gmail - nairobilug [@] gmail | stickyboy, rwanyoike
 [Gitter](https://gitter.im/nairobilug) | Unknown 🔥
 [Reddit](https://www.reddit.com/r/nairobilug) | Unknown 🔥
 [Slack](https://nairobilug.slack.com/) | (╯°□°)╯︵ ┻━┻
-
-In the long term, we should devise a system to ensure an routine fair and democratic selection of moderators.
+ 
