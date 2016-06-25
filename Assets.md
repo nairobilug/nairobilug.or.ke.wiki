@@ -1,4 +1,7 @@
-Service 🔧 | Control :godmode:
+A table of **known** @nairobilug moderators by service. If you'd like to be a moderator, please open an [issue](https://github.com/nairobilug/nairobilug.or.ke/issues) on the @nairobilug repo. 
+Please refrain from creating new communities without a discussion! 
+
+Service | Moderator
 --- | ---
 [Website](https://nairobilug.or.ke/) | Unknown 🔥
 [Github](https://github.com/nairobilug) | stickyboy, rwanyoike
@@ -11,6 +14,4 @@ Gmail - nairobilug [@] gmail | stickyboy, rwanyoike
 [Reddit](https://www.reddit.com/r/nairobilug) | Unknown 🔥
 [Slack](https://nairobilug.slack.com/) | (╯°□°)╯︵ ┻━┻
 
-![](http://gifs.joelglovier.com/contempt/Dwight-Schrute-look-of-disapproval.gif)
-
-**NOTE:** No new communities without a discussion!
+In the long term, we should devise a system to ensure an routine fair and democratic selection of moderators.
