@@ -1,6 +1,6 @@
 A table of **known** @nairobilug moderators by service. If you'd like to be a moderator, please open an [issue](https://github.com/nairobilug/nairobilug.or.ke/issues) on the @nairobilug repo.
 
-Please refrain from creating new communities without a discussion! In the long term, we should devise a system to ensure an routine (democratic) selection of moderators.
+Please refrain from creating new communities without a discussion! In the long term, we should devise a system to ensure an routine selection of moderators, and maintenance of services.
 
 Service | Moderator (IRC)
 --- | ---
