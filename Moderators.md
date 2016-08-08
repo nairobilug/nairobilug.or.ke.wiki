@@ -10,6 +10,7 @@ CloudFlare | stickyboy, rwanyoike
 IRC - #nairobilug | stickyboy, rwanyoike, eebrah
 [Google Groups](https://groups.google.com/group/nairobi-gnu) | stickyboy, rwanyoike
 [Google+](https://plus.google.com/u/0/communities/107260210367217532462) | highPriestLOL
+[Google+ Page](https://plus.google.com/108502853953021972280) | Unknown 🔥
 [Twitter](https://twitter.com/nairobilug) | stickyboy, rwanyoike
 Gmail - nairobilug [@] gmail | stickyboy, rwanyoike
 [Gitter](https://gitter.im/nairobilug) | Unknown 🔥
