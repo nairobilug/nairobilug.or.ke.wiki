@@ -17,3 +17,4 @@ Gmail - nairobilug [@] gmail | stickyboy, rwanyoike
 [Reddit](https://www.reddit.com/r/nairobilug) | Unknown 🔥
 [Slack](https://nairobilug.slack.com/) | (╯°□°)╯︵ ┻━┻
 [Youtube](https://www.youtube.com/channel/UCn8xZY-AQMZ0RBy6EBPsvvQ) | Unknown 😭 
+Telegram | poppingtonic, highPriestLOL
