@@ -15,6 +15,5 @@ IRC - #nairobilug | stickyboy, raywan, eebrah
 Gmail - nairobilug [@] gmail | stickyboy, raywan
 [Gitter](https://gitter.im/nairobilug) | Unknown 🔥
 [Reddit](https://www.reddit.com/r/nairobilug) | Unknown 🔥
-[Slack](https://nairobilug.slack.com/) | (╯°□°)╯︵ ┻━┻
 [Youtube](https://www.youtube.com/channel/UCn8xZY-AQMZ0RBy6EBPsvvQ) | Unknown 😭 
 [Telegram](https://telegram.me/joinchat/DB08UUD-SgWrieO1ecqCcg) | poppingtonic, highPriestLOL
