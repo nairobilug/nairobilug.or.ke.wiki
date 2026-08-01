@@ -5,7 +5,7 @@ Let's avoid creating new communities without discussion. In the future, we'll es
 Service | Moderator (IRC)
 --- | ---
 Email - `nairobilug [@] gmail` | raywan, stickyboy
-[nairobilug.or.ke](https://nairobilug.or.ke/) | ⚠️
+[nairobilug.org](https://nairobilug.org) | [@PaulMayero](https://github.com/PaulMayero)
 Cloudflare | [nairobilug email]
 [Discord](https://discordapp.com/invite/pxbFbdC) | [nairobilug email]
 [Github](https://github.com/nairobilug) | [nairobilug email]
